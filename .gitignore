@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+# design notes kept locally
+.impeccable/
+PRODUCT.md
+DESIGN.md

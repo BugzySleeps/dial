@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Dial
+GenericName=World Radio
+Comment=A vintage desk radio: spin the globe and tune into a station anywhere on Earth
+Exec=dial
+Icon=dial
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=radio;internet radio;stations;world;globe;
+StartupWMClass=dial
+StartupNotify=false
